@@ -1,3 +1,5 @@
+**Each ship is it's own mod in the mod folder. this will NOT function if you bundle the ships into a "KTI-Shipyards.zip" file.**
+
 # K-Tech Industrial shipyards 
 
 - After speaking with several mining crews that often use the Rusatom-Antonoff-K255 Titan, the CEO of K-Tech Industrial decided to open a new shipyard department. K-Tech Industrial Shipyards has been tasked with overseeing the modification of existing ships to expand thier capabilities. 
