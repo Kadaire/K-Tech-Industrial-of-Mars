@@ -15,7 +15,8 @@ All credit to the fixes and added functionality is to Hev from the DV discord mo
 # Branches
 - The [K-Tech Industrial shipyards](https://github.com/Kadaire/K-Tech-Industrial-of-Mars/tree/Main/K-Tech%20Industrial%20Shipyards) department adds new ship variants to the game as separate mod files. 
 - The [K-Tech Industrial Electronics](https://github.com/Kadaire/K-Tech-Industrial-of-Mars/tree/Main/K-Tech%20Industrial%20Electronics) department hosts a single mod made by ZKY which adds a zoom function to the pilot LIDAR screen on the J Menu. 
-**This branch requires the [ZKYLoader](https://github.com/ZakrinYoran/ZKYLoader) patch installed on your ships computer (install ZKYLoader for these to work) (My mods go here: DV install folder/mods/mods/KTI mod files.zip) (ZKYLoader goes here: DV install folder/mods/ZKYLoader.zip**
+**This branch requires the [ZKYLoader](https://github.com/ZakrinYoran/ZKYLoader) patch installed on your ships computer (install ZKYLoader for these to work)**
+- **(My mods go here: steamapps/common/dV Rings of Saturn/mods/mods/) (ZKYLoader goes here: steamapps/common/dV Rings of Saturn/mods**
 **TESTING NEEDED FOR HEVLIB compatibility.**
 
 
