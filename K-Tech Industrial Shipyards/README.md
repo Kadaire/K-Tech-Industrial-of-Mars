@@ -46,7 +46,8 @@
 - internal capacity increased, RCS mounts slightly modified. 
 
 # Important Compatiblity Note:
-**`K-Tech Industrial` Branded Mods DO NOT currently work with the Industries of Enceladus mod. There is no current workaround for this. Will update this section if that changes.**
+- **`K-Tech Industrial` Branded Mods DO NOT currently work with the Industries of Enceladus mod. There is no current workaround for this. Will update this section if that changes.**
+- **These ship mods SHOULD work with Hev's Industries of Enceladus Rewrite mod, but have not been fully tested.**
 
 ## Limitation of Liability
 
