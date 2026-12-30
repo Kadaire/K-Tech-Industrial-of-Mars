@@ -13,6 +13,7 @@ All credit to the fixes and added functionality is to Hev from the DV discord mo
 
 # Important Compatiblity Note:
 **`K-Tech Industrial` Branded Mods DO NOT currently work with the Industries of Enceladus mod. There is no current workaround for this. Will update this section if that changes.**
+**`K-Tech Industrial` Branded Mods Should be compatible with the IoE Rewrite mod by Hev, your mileage may vary.**
 
 # Collaborators
 - [Bootleg Industries](https://github.com/digitalbarrito/BootlegIndustries) Has provided aftermarket modifications to the K225 "TitanXL" by adding a secondary Aux Power slot, as well as increasing the durability of the MPR Series RCS Thruster. (Repair costs have increased due to the more robust nature of the parts)
